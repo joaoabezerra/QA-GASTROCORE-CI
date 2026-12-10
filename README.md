@@ -1,0 +1,1 @@
+# QA-GASTROCORE-CI
